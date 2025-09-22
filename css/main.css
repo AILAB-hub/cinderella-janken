@@ -1,0 +1,520 @@
+/* 基本設定 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Hiragino Sans', 'Yu Gothic', 'Meiryo', sans-serif;
+    overflow: hidden;
+    background: #191970;
+    color: #FFFFFF;
+    user-select: none;
+}
+
+/* 画面管理 */
+.screen {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    display: none;
+    overflow: hidden;
+}
+
+.screen.active {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* タイトル画面 */
+#titleScreen {
+    background: linear-gradient(135deg, #191970 0%, #4B0082 50%, #2F4F4F 100%);
+    position: relative;
+}
+
+.title-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+.stars-container {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}
+
+.star {
+    position: absolute;
+    width: 4px;
+    height: 4px;
+    background: #FFD700;
+    border-radius: 50%;
+    animation: twinkle 2s ease-in-out infinite alternate;
+}
+
+.castle-silhouette {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 300px;
+    height: 200px;
+    background: linear-gradient(45deg, #2F4F4F, #708090);
+    clip-path: polygon(10% 100%, 20% 60%, 30% 80%, 40% 40%, 50% 60%, 60% 20%, 70% 50%, 80% 30%, 90% 100%);
+    z-index: 2;
+}
+
+.title-content {
+    position: relative;
+    z-index: 10;
+    text-align: center;
+}
+
+.main-title {
+    font-size: 3.5rem;
+    font-weight: bold;
+    color: #FFD700;
+    text-shadow: 3px 3px 6px #8B008B;
+    margin-bottom: 2rem;
+    animation: titleGlow 3s ease-in-out infinite alternate;
+}
+
+.magic-wand {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    animation: float 2s ease-in-out infinite alternate;
+}
+
+.menu-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    align-items: center;
+}
+
+.menu-btn {
+    background: linear-gradient(45deg, #4169E1, #6495ED);
+    border: none;
+    padding: 1rem 2rem;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #FFFFFF;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-shadow: 1px 1px 2px #000000;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    min-width: 200px;
+}
+
+.menu-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.5);
+}
+
+.difficulty-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin: 1rem 0;
+}
+
+.difficulty-btn.easy {
+    background: linear-gradient(45deg, #FFB6C1, #FF69B4);
+}
+
+.difficulty-btn.normal {
+    background: linear-gradient(45deg, #FFD700, #FFA500);
+}
+
+.difficulty-btn.hard {
+    background: linear-gradient(45deg, #FF4500, #DC143C);
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* 会話画面 */
+#dialogueScreen {
+    background: #2F4F4F;
+}
+
+.dialogue-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.scene-bg {
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    filter: brightness(0.8);
+}
+
+.dialogue-content {
+    position: relative;
+    z-index: 10;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: flex-end;
+}
+
+.character-left,
+.character-right {
+    position: absolute;
+    bottom: 0;
+    width: 300px;
+    height: 400px;
+}
+
+.character-left {
+    left: 10%;
+}
+
+.character-right {
+    right: 10%;
+}
+
+.character-sprite {
+    width: 100%;
+    height: 100%;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: bottom center;
+}
+
+.dialogue-panel {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80%;
+    max-width: 800px;
+    background: rgba(0, 0, 0, 0.8);
+    border: 3px solid #FFD700;
+    border-radius: 15px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+}
+
+.dialogue-text {
+    font-size: 1.3rem;
+    line-height: 1.6;
+    min-height: 100px;
+    margin-bottom: 1rem;
+}
+
+.next-btn {
+    float: right;
+    background: #FFD700;
+    color: #000000;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.next-btn:hover {
+    background: #FFA500;
+    transform: scale(1.05);
+}
+
+/* ゲーム画面 */
+#gameScreen {
+    background: linear-gradient(135deg, #87CEEB 0%, #98FB98 50%, #F0E68C 100%);
+}
+
+.game-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="50" cy="50" r="2" fill="white" opacity="0.1"/></svg>');
+}
+
+.game-ui {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    padding: 2rem;
+}
+
+.status-panel {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(0, 0, 0, 0.7);
+    padding: 1rem 2rem;
+    border-radius: 15px;
+    margin-bottom: 2rem;
+    backdrop-filter: blur(5px);
+}
+
+.round-counter,
+.level-text,
+.timer {
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+.level-gauge {
+    width: 150px;
+    height: 20px;
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 0 0.5rem;
+}
+
+.level-progress {
+    height: 100%;
+    background: linear-gradient(90deg, #FFD700, #FFA500);
+    border-radius: 10px;
+    transition: width 1s ease;
+    width: 20%;
+}
+
+.character-display {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 300px;
+    height: 400px;
+}
+
+.game-character {
+    width: 100%;
+    height: 100%;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    position: relative;
+}
+
+.transformation-effect {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    background: radial-gradient(circle, rgba(255, 215, 0, 0.8) 0%, transparent 70%);
+    border-radius: 50%;
+}
+
+.game-controls {
+    position: absolute;
+    bottom: 2rem;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.janken-buttons {
+    display: flex;
+    gap: 2rem;
+}
+
+.janken-btn {
+    background: linear-gradient(145deg, #FFFFFF, #E6E6E6);
+    border: 3px solid #FFD700;
+    border-radius: 20px;
+    padding: 1.5rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+    min-width: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.janken-btn:hover {
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 0 10px 20px rgba(255, 215, 0, 0.4);
+}
+
+.janken-btn:active {
+    transform: translateY(-2px) scale(1.02);
+}
+
+.janken-icon {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.janken-label {
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #333333;
+}
+
+.result-panel {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(0, 0, 0, 0.9);
+    padding: 3rem;
+    border-radius: 20px;
+    border: 3px solid #FFD700;
+    text-align: center;
+    z-index: 100;
+    min-width: 400px;
+}
+
+.result-content h3 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    color: #FFD700;
+}
+
+.choices-display {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 2rem 0;
+}
+
+.player-choice,
+.ai-choice {
+    text-align: center;
+}
+
+.choice-icon {
+    font-size: 3rem;
+    margin: 1rem 0;
+}
+
+.vs-text {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #FF4500;
+}
+
+.result-message {
+    font-size: 1.5rem;
+    margin: 2rem 0;
+    font-weight: bold;
+}
+
+.next-round-btn {
+    background: linear-gradient(45deg, #32CD32, #228B22);
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: 20px;
+    color: white;
+    font-size: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.next-round-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(50, 205, 50, 0.5);
+}
+
+/* エンディング画面 */
+#endingScreen {
+    background: #191970;
+}
+
+.ending-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.ending-bg {
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+}
+
+.ending-content {
+    position: relative;
+    z-index: 10;
+    text-align: center;
+    padding: 2rem;
+}
+
+.ending-title {
+    font-size: 3rem;
+    font-weight: bold;
+    color: #FFD700;
+    text-shadow: 3px 3px 6px #8B008B;
+    margin-bottom: 2rem;
+}
+
+.ending-character {
+    width: 300px;
+    height: 400px;
+    margin: 2rem auto;
+}
+
+.ending-sprite {
+    width: 100%;
+    height: 100%;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.ending-text {
+    max-width: 600px;
+    margin: 2rem auto;
+}
+
+.ending-text p {
+    font-size: 1.4rem;
+    line-height: 1.8;
+    background: rgba(0, 0, 0, 0.7);
+    padding: 2rem;
+    border-radius: 15px;
+}
+
+.ending-buttons {
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+    margin-top: 3rem;
+}
+
+.ending-btn {
+    background: linear-gradient(45deg, #4169E1, #6495ED);
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: 20px;
+    color: white;
+    font-size: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.ending-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(65, 105, 225, 0.5);
+}

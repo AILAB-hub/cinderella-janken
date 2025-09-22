@@ -1,0 +1,7 @@
+font_id,font_family,font_size,font_weight,color,shadow_color,shadow_offset_x,shadow_offset_y,shadow_blur,text_align
+title_main,serif,48,bold,#FFD700,#8B4513,2,2,4,center
+dialogue_text,sans-serif,18,normal,#2F4F4F,#FFFFFF,1,1,2,left
+ui_button,sans-serif,16,bold,#FFFFFF,#000000,1,1,3,center
+status_info,monospace,14,normal,#4169E1,none,0,0,0,right
+ending_title,serif,36,bold,#FF69B4,#8B008B,3,3,6,center
+tooltip_text,sans-serif,12,normal,#000000,#FFFFE0,0,0,1,center

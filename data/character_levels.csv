@@ -1,0 +1,6 @@
+character_id,level,costume_name,image_file,hair_file,accessory_file,special_effect,description
+cinderella,1,ボロボロの服,cinderella_lv1_dress.png,cinderella_lv1_hair.png,none,none,継ぎはぎだらけの古い服
+cinderella,2,メイド服,cinderella_lv2_dress.png,cinderella_lv2_hair.png,cinderella_lv2_apron.png,clean_sparkle,清楚な白いメイド服
+cinderella,3,お出かけドレス,cinderella_lv3_dress.png,cinderella_lv3_hair.png,cinderella_lv3_ribbon.png,flower_petals,可愛いリボン付きドレス
+cinderella,4,パーティードレス,cinderella_lv4_dress.png,cinderella_lv4_hair.png,cinderella_lv4_jewelry.png,jewel_shine,豪華な装飾のイブニングドレス
+cinderella,5,プリンセスドレス,cinderella_lv5_dress.png,cinderella_lv5_hair.png,cinderella_lv5_tiara.png,holy_aura,純白のプリンセスドレスとティアラ

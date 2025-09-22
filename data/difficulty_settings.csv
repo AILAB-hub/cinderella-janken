@@ -1,0 +1,5 @@
+difficulty_id,difficulty_name,display_name,icon,description,ai_win_rate,time_limit,hint_enabled,ai_strategy,unlock_condition
+easy,やさしい,🌸 やさしい 🌸,sakura.png,初心者向けの優しい難易度,0.25,240,true,1,default
+normal,ふつう,⭐ ふつう ⭐,star.png,バランスの取れた標準難易度,0.40,180,false,2,default
+hard,むずかしい,🔥 むずかしい 🔥,fire.png,上級者向けの挑戦的難易度,0.60,120,false,3,normal_clear
+expert,エキスパート,💎 エキスパート 💎,diamond.png,真の実力者のための最高難易度,0.75,90,false,4,hard_clear

@@ -1,0 +1,8 @@
+effect_id,effect_name,particle_image,particle_count,duration,color_start,color_end,movement_pattern,size_range,trigger
+transformation_burst,変身の輝き,star_particle.png,50,3000,#FFD700,#FFFFFF,spiral_out,10-30,level_up
+victory_sparkle,勝利の煌めき,sparkle.png,30,2000,#00FF00,#FFFF00,random_float,5-15,win_result
+defeat_fade,敗北の霞,smoke.png,20,1500,#808080,#000000,drift_down,8-20,lose_result
+neutral_glow,平静の光,glow.png,15,1000,#87CEEB,#E6E6FA,gentle_pulse,12-25,draw_result
+magic_aura,魔法のオーラ,aura.png,40,4000,#FF00FF,#8A2BE2,orbit_character,15-35,continuous
+princess_fireworks,プリンセス花火,firework.png,100,5000,#FFD700,#FF69B4,explosion_burst,20-50,ending_princess
+title_stars,タイトル星空,star_small.png,25,infinite,#FFFFFF,#FFD700,twinkle_random,3-8,title_screen

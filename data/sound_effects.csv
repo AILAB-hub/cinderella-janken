@@ -1,0 +1,12 @@
+sound_id,file_name,sound_type,volume,loop,fade_in,fade_out,category,trigger_event
+title_bgm,title_theme.mp3,bgm,0.7,true,2000,1000,music,scene_load
+game_bgm,game_theme.mp3,bgm,0.6,true,1000,1000,music,game_start
+victory_fanfare,victory.mp3,sfx,0.8,false,0,0,effect,player_win
+defeat_sound,defeat.mp3,sfx,0.7,false,0,0,effect,player_lose
+transformation,magic_sparkle.mp3,sfx,0.9,false,500,0,magic,level_up
+button_click,click.wav,ui,0.5,false,0,0,interface,button_press
+dialogue_beep,text_beep.wav,ui,0.3,false,0,0,interface,text_advance
+princess_bgm,victory_grand.mp3,bgm,0.8,true,1500,1000,music,ending_princess
+lady_bgm,victory_elegant.mp3,bgm,0.7,true,1500,1000,music,ending_lady
+maid_bgm,hope_theme.mp3,bgm,0.6,true,1500,1000,music,ending_maid
+commoner_bgm,melancholy.mp3,bgm,0.6,true,1500,1000,music,ending_commoner

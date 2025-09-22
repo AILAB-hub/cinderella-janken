@@ -1,0 +1,6 @@
+costume_id,level,name,main_color,accent_color,fabric_type,decoration,rarity,unlock_condition
+tattered_dress,1,ボロボロの服,#8B4513,#A0522D,cotton,patches,common,default
+maid_outfit,2,メイド服,#FFFFFF,#4169E1,linen,apron,common,level_2_reach
+casual_dress,3,お出かけドレス,#FFB6C1,#FF69B4,silk,ribbons,uncommon,level_3_reach
+party_dress,4,パーティードレス,#9370DB,#FFD700,velvet,jewels,rare,level_4_reach
+princess_gown,5,プリンセスドレス,#F8F8FF,#C0C0C0,satin,tiara,legendary,level_5_reach

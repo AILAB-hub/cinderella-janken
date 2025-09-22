@@ -1,0 +1,417 @@
+/* アニメーション定義 */
+
+/* タイトル画面アニメーション */
+@keyframes titleGlow {
+    0% { 
+        text-shadow: 3px 3px 6px #8B008B, 0 0 10px #FFD700; 
+    }
+    100% { 
+        text-shadow: 3px 3px 6px #8B008B, 0 0 20px #FFD700, 0 0 30px #FFD700; 
+    }
+}
+
+@keyframes twinkle {
+    0% { 
+        opacity: 0.3;
+        transform: scale(0.8);
+    }
+    100% { 
+        opacity: 1;
+        transform: scale(1.2);
+    }
+}
+
+@keyframes float {
+    0% { 
+        transform: translateY(0px) rotate(0deg); 
+    }
+    100% { 
+        transform: translateY(-10px) rotate(5deg); 
+    }
+}
+
+/* 変身アニメーション */
+@keyframes transformationGlow {
+    0% { 
+        opacity: 0; 
+        transform: scale(0.8); 
+    }
+    50% { 
+        opacity: 1; 
+        transform: scale(1.2); 
+    }
+    100% { 
+        opacity: 0; 
+        transform: scale(1.0); 
+    }
+}
+
+@keyframes levelUpPulse {
+    0% { 
+        transform: scale(1.0); 
+        filter: brightness(1.0); 
+    }
+    25% { 
+        transform: scale(1.1); 
+        filter: brightness(1.5); 
+    }
+    50% { 
+        transform: scale(1.05); 
+        filter: brightness(1.8); 
+    }
+    75% { 
+        transform: scale(1.1); 
+        filter: brightness(1.3); 
+    }
+    100% { 
+        transform: scale(1.0); 
+        filter: brightness(1.0); 
+    }
+}
+
+@keyframes sparkleEffect {
+    0% { 
+        opacity: 0;
+        transform: scale(0) rotate(0deg);
+    }
+    50% { 
+        opacity: 1;
+        transform: scale(1) rotate(180deg);
+    }
+    100% { 
+        opacity: 0;
+        transform: scale(0) rotate(360deg);
+    }
+}
+
+/* パーティクルエフェクト */
+.particle {
+    position: absolute;
+    pointer-events: none;
+    border-radius: 50%;
+}
+
+.particle-star {
+    width: 8px;
+    height: 8px;
+    background: #FFD700;
+    animation: particleStar 2s ease-out forwards;
+}
+
+.particle-sparkle {
+    width: 6px;
+    height: 6px;
+    background: #FFFFFF;
+    animation: particleSparkle 1.5s ease-out forwards;
+}
+
+.particle-heart {
+    width: 10px;
+    height: 10px;
+    background: #FF69B4;
+    animation: particleHeart 2.5s ease-out forwards;
+}
+
+@keyframes particleStar {
+    0% {
+        transform: translateY(0) scale(1) rotate(0deg);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-100px) scale(0) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@keyframes particleSparkle {
+    0% {
+        transform: scale(0) rotate(0deg);
+        opacity: 1;
+    }
+    50% {
+        transform: scale(1) rotate(180deg);
+        opacity: 1;
+    }
+    100% {
+        transform: scale(0) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@keyframes particleHeart {
+    0% {
+        transform: translateY(0) scale(1);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-80px) scale(0);
+        opacity: 0;
+    }
+}
+
+/* UI要素アニメーション */
+@keyframes buttonHover {
+    0% { 
+        transform: scale(1.0); 
+    }
+    100% { 
+        transform: scale(1.05); 
+    }
+}
+
+@keyframes buttonClick {
+    0% { 
+        transform: scale(1.0); 
+    }
+    50% { 
+        transform: scale(0.95); 
+    }
+    100% { 
+        transform: scale(1.0); 
+    }
+}
+
+@keyframes fadeIn {
+    0% { 
+        opacity: 0; 
+        transform: translateY(20px); 
+    }
+    100% { 
+        opacity: 1; 
+        transform: translateY(0); 
+    }
+}
+
+@keyframes fadeOut {
+    0% { 
+        opacity: 1; 
+        transform: translateY(0); 
+    }
+    100% { 
+        opacity: 0; 
+        transform: translateY(-20px); 
+    }
+}
+
+@keyframes slideInLeft {
+    0% { 
+        transform: translateX(-100px); 
+        opacity: 0; 
+    }
+    100% { 
+        transform: translateX(0); 
+        opacity: 1; 
+    }
+}
+
+@keyframes slideInRight {
+    0% { 
+        transform: translateX(100px); 
+        opacity: 0; 
+    }
+    100% { 
+        transform: translateX(0); 
+        opacity: 1; 
+    }
+}
+
+/* タイプライター効果 */
+@keyframes typewriter {
+    from { width: 0; }
+    to { width: 100%; }
+}
+
+.typewriter-effect {
+    overflow: hidden;
+    white-space: nowrap;
+    border-right: 2px solid #FFD700;
+    animation: typewriter 2s steps(40) forwards;
+}
+
+.typewriter-effect.complete {
+    border-right: none;
+}
+
+/* 勝利・敗北エフェクト */
+@keyframes victoryBurst {
+    0% {
+        transform: scale(0) rotate(0deg);
+        opacity: 1;
+    }
+    50% {
+        transform: scale(1.5) rotate(180deg);
+        opacity: 1;
+    }
+    100% {
+        transform: scale(2) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@keyframes defeatFade {
+    0% {
+        filter: brightness(1) saturate(1);
+        transform: scale(1);
+    }
+    100% {
+        filter: brightness(0.3) saturate(0.3);
+        transform: scale(0.9);
+    }
+}
+
+.victory-effect {
+    animation: victoryBurst 2s ease-out;
+}
+
+.defeat-effect {
+    animation: defeatFade 1.5s ease-out;
+}
+
+/* レベルゲージアニメーション */
+@keyframes gaugeIncrease {
+    0% {
+        transform: scaleX(0);
+    }
+    100% {
+        transform: scaleX(1);
+    }
+}
+
+.level-progress.animate {
+    animation: gaugeIncrease 1s ease-out;
+    transform-origin: left;
+}
+
+/* 画面遷移エフェクト */
+.screen-transition-enter {
+    animation: fadeIn 1s ease-out;
+}
+
+.screen-transition-exit {
+    animation: fadeOut 1s ease-out;
+}
+
+/* キャラクター感情表現アニメーション */
+@keyframes emotionBounce {
+    0%, 100% { 
+        transform: translateY(0); 
+    }
+    50% { 
+        transform: translateY(-10px); 
+    }
+}
+
+@keyframes emotionShake {
+    0%, 100% { 
+        transform: translateX(0); 
+    }
+    25% { 
+        transform: translateX(-5px); 
+    }
+    75% { 
+        transform: translateX(5px); 
+    }
+}
+
+@keyframes emotionGlow {
+    0% { 
+        filter: drop-shadow(0 0 0 rgba(255, 255, 255, 0)); 
+    }
+    100% { 
+        filter: drop-shadow(0 0 20px rgba(255, 255, 255, 0.8)); 
+    }
+}
+
+.character-emotion-happy {
+    animation: emotionBounce 1s ease-in-out;
+}
+
+.character-emotion-sad {
+    animation: emotionShake 0.5s ease-in-out;
+}
+
+.character-emotion-surprise {
+    animation: emotionGlow 1s ease-in-out;
+}
+
+/* エンディング特殊エフェクト */
+@keyframes fireworks {
+    0% {
+        transform: scale(0) rotate(0deg);
+        opacity: 1;
+    }
+    50% {
+        transform: scale(1) rotate(180deg);
+        opacity: 1;
+    }
+    100% {
+        transform: scale(2) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@keyframes confetti {
+    0% {
+        transform: translateY(-100vh) rotate(0deg);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(100vh) rotate(720deg);
+        opacity: 0;
+    }
+}
+
+.fireworks-effect {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background: radial-gradient(circle, #FFD700, #FF69B4);
+    border-radius: 50%;
+    animation: fireworks 3s ease-out;
+}
+
+.confetti-effect {
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    animation: confetti 3s linear;
+}
+
+/* ローディングアニメーション */
+@keyframes loading {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.loading-spinner {
+    width: 40px;
+    height: 40px;
+    border: 4px solid rgba(255, 215, 0, 0.3);
+    border-top: 4px solid #FFD700;
+    border-radius: 50%;
+    animation: loading 1s linear infinite;
+}
+
+/* レスポンシブアニメーション調整 */
+@media (max-width: 768px) {
+    .particle {
+        animation-duration: 1s;
+    }
+    
+    .transformation-effect {
+        animation-duration: 2s;
+    }
+    
+    .typewriter-effect {
+        animation-duration: 1.5s;
+    }
+}
+
+/* アクセシビリティ対応 */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}

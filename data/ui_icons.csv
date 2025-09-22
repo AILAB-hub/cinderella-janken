@@ -1,0 +1,6 @@
+icon_id,icon_image,tooltip_text,x_pos,y_pos,size,hover_effect,click_effect
+level_star,star_golden.png,現在の変身レベル,580,30,24,glow,pulse
+round_counter,round_icon.png,現在のラウンド数,80,30,20,rotate,bounce
+timer_icon,hourglass.png,残り時間,720,30,24,shake,flash
+magic_wand,wand_sparkle.png,魔法の力,400,80,32,sparkle,magic_burst
+win_crown,crown_small.png,勝利回数,650,80,20,shine,celebration

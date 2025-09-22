@@ -1,0 +1,4 @@
+character_id,character_name,base_image_path,voice_type,default_emotion,scale_factor
+cinderella,シンデレラ,images/characters/cinderella/,soft_female,neutral,1.0
+godmother,フェアリーゴッドマザー,images/characters/godmother/,warm_female,smile,0.9
+prince,王子様,images/characters/prince/,gentle_male,noble,1.1

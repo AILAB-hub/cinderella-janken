@@ -1,0 +1,410 @@
+/* レスポンシブデザイン */
+
+/* デスクトップ (1024px以上) */
+@media (min-width: 1024px) {
+    .main-title {
+        font-size: 4rem;
+    }
+    
+    .menu-btn {
+        font-size: 1.4rem;
+        padding: 1.2rem 2.5rem;
+        min-width: 250px;
+    }
+    
+    .dialogue-text {
+        font-size: 1.4rem;
+    }
+    
+    .janken-btn {
+        padding: 2rem;
+        min-width: 120px;
+    }
+    
+    .janken-icon {
+        font-size: 3rem;
+    }
+}
+
+/* タブレット (768px - 1023px) */
+@media (max-width: 1023px) and (min-width: 768px) {
+    .main-title {
+        font-size: 3rem;
+    }
+    
+    .menu-btn {
+        font-size: 1.2rem;
+        padding: 1rem 2rem;
+        min-width: 200px;
+    }
+    
+    .character-left,
+    .character-right {
+        width: 250px;
+        height: 350px;
+    }
+    
+    .character-left {
+        left: 5%;
+    }
+    
+    .character-right {
+        right: 5%;
+    }
+    
+    .dialogue-panel {
+        width: 85%;
+        padding: 1.5rem;
+    }
+    
+    .dialogue-text {
+        font-size: 1.2rem;
+    }
+    
+    .character-display {
+        width: 250px;
+        height: 350px;
+    }
+    
+    .janken-buttons {
+        gap: 1.5rem;
+    }
+    
+    .janken-btn {
+        padding: 1.2rem;
+        min-width: 90px;
+    }
+    
+    .janken-icon {
+        font-size: 2.2rem;
+    }
+    
+    .status-panel {
+        padding: 0.8rem 1.5rem;
+        font-size: 0.9rem;
+    }
+    
+    .level-gauge {
+        width: 120px;
+        height: 16px;
+    }
+}
+
+/* モバイル (767px以下) */
+@media (max-width: 767px) {
+    body {
+        font-size: 14px;
+    }
+    
+    .main-title {
+        font-size: 2.5rem;
+        margin-bottom: 1.5rem;
+    }
+    
+    .magic-wand {
+        font-size: 1.5rem;
+        margin-bottom: 1.5rem;
+    }
+    
+    .menu-btn {
+        font-size: 1rem;
+        padding: 0.8rem 1.5rem;
+        min-width: 180px;
+    }
+    
+    .difficulty-buttons {
+        gap: 0.3rem;
+    }
+    
+    /* 会話画面のモバイル対応 */
+    .character-left,
+    .character-right {
+        width: 150px;
+        height: 200px;
+        bottom: 120px;
+    }
+    
+    .character-left {
+        left: 2%;
+    }
+    
+    .character-right {
+        right: 2%;
+    }
+    
+    .dialogue-panel {
+        width: 95%;
+        padding: 1rem;
+        margin-bottom: 1rem;
+        bottom: 0;
+    }
+    
+    .dialogue-text {
+        font-size: 1rem;
+        line-height: 1.4;
+        min-height: 80px;
+    }
+    
+    .next-btn {
+        padding: 0.6rem 1rem;
+        font-size: 0.9rem;
+    }
+    
+    /* ゲーム画面のモバイル対応 */
+    .game-ui {
+        padding: 1rem;
+    }
+    
+    .status-panel {
+        flex-direction: column;
+        gap: 0.8rem;
+        padding: 1rem;
+        text-align: center;
+    }
+    
+    .level-info {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.5rem;
+    }
+    
+    .level-gauge {
+        width: 100px;
+        height: 14px;
+    }
+    
+    .character-display {
+        width: 200px;
+        height: 280px;
+        top: 45%;
+    }
+    
+    .janken-buttons {
+        gap: 1rem;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    .janken-btn {
+        padding: 1rem;
+        min-width: 80px;
+    }
+    
+    .janken-icon {
+        font-size: 2rem;
+    }
+    
+    .janken-label {
+        font-size: 0.9rem;
+    }
+    
+    .result-panel {
+        width: 90%;
+        padding: 2rem 1rem;
+        margin: 0 auto;
+    }
+    
+    .choices-display {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .vs-text {
+        font-size: 1.2rem;
+    }
+    
+    .choice-icon {
+        font-size: 2.5rem;
+    }
+    
+    /* エンディング画面のモバイル対応 */
+    .ending-title {
+        font-size: 2rem;
+        margin-bottom: 1rem;
+    }
+    
+    .ending-character {
+        width: 200px;
+        height: 280px;
+        margin: 1rem auto;
+    }
+    
+    .ending-text p {
+        font-size: 1.1rem;
+        padding: 1.5rem;
+    }
+    
+    .ending-buttons {
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+        margin-top: 2rem;
+    }
+    
+    .ending-btn {
+        width: 200px;
+        font-size: 1rem;
+    }
+}
+
+/* 小型モバイル (480px以下) */
+@media (max-width: 480px) {
+    .main-title {
+        font-size: 2rem;
+    }
+    
+    .menu-btn {
+        min-width: 160px;
+        font-size: 0.9rem;
+        padding: 0.7rem 1.2rem;
+    }
+    
+    .character-left,
+    .character-right {
+        width: 120px;
+        height: 160px;
+    }
+    
+    .dialogue-text {
+        font-size: 0.9rem;
+        min-height: 70px;
+    }
+    
+    .character-display {
+        width: 160px;
+        height: 220px;
+    }
+    
+    .janken-btn {
+        min-width: 70px;
+        padding: 0.8rem;
+    }
+    
+    .janken-icon {
+        font-size: 1.8rem;
+    }
+    
+    .status-panel {
+        font-size: 0.8rem;
+    }
+    
+    .result-panel {
+        padding: 1.5rem 0.8rem;
+    }
+    
+    .ending-title {
+        font-size: 1.8rem;
+    }
+}
+
+/* 横画面対応 */
+@media (max-height: 600px) and (orientation: landscape) {
+    .character-left,
+    .character-right {
+        bottom: 60px;
+        height: 180px;
+    }
+    
+    .dialogue-panel {
+        margin-bottom: 0.5rem;
+    }
+    
+    .character-display {
+        top: 40%;
+        height: 250px;
+    }
+    
+    .game-controls {
+        bottom: 1rem;
+    }
+    
+    .status-panel {
+        margin-bottom: 1rem;
+    }
+}
+
+/* アクセシビリティ対応 */
+@media (prefers-reduced-motion: reduce) {
+    .star {
+        animation: none;
+    }
+    
+    .magic-wand {
+        animation: none;
+    }
+    
+    .main-title {
+        animation: none;
+    }
+}
+
+/* ハイコントラストモード対応 */
+@media (prefers-contrast: high) {
+    .menu-btn {
+        border: 3px solid #FFFFFF;
+    }
+    
+    .dialogue-panel {
+        border-width: 4px;
+        background: rgba(0, 0, 0, 0.95);
+    }
+    
+    .janken-btn {
+        border-width: 4px;
+    }
+    
+    .result-panel {
+        border-width: 4px;
+        background: rgba(0, 0, 0, 0.95);
+    }
+}
+
+/* フォント設定の調整 */
+@media (max-width: 767px) {
+    * {
+        font-family: 'Hiragino Sans', 'Yu Gothic', 'Meiryo', system-ui, sans-serif;
+    }
+}
+
+/* タッチデバイス向け調整 */
+@media (hover: none) and (pointer: coarse) {
+    .menu-btn,
+    .janken-btn,
+    .next-btn,
+    .ending-btn {
+        min-height: 44px; /* タッチターゲットサイズ */
+        padding: 1rem;
+    }
+    
+    .janken-btn:hover {
+        transform: none;
+    }
+    
+    .janken-btn:active {
+        transform: scale(0.95);
+        background: linear-gradient(145deg, #E6E6E6, #CCCCCC);
+    }
+}
+
+/* Print styles (もし必要な場合) */
+@media print {
+    body {
+        background: white;
+        color: black;
+    }
+    
+    .screen {
+        position: static;
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+    
+    .title-background,
+    .dialogue-background,
+    .game-background,
+    .ending-background {
+        display: none;
+    }
+}

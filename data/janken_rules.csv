@@ -1,0 +1,10 @@
+player_choice,opponent_choice,result,transformation_change,score_change,special_effect,result_text
+rock,rock,draw,0,0,sparkle_neutral,引き分けです
+rock,paper,lose,-1,-10,fade_disappointment,負けです...
+rock,scissors,win,1,10,burst_celebration,勝利です！
+paper,rock,win,1,10,burst_celebration,勝利です！
+paper,paper,draw,0,0,sparkle_neutral,引き分けです
+paper,scissors,lose,-1,-10,fade_disappointment,負けです...
+scissors,rock,lose,-1,-10,fade_disappointment,負けです...
+scissors,paper,win,1,10,burst_celebration,勝利です！
+scissors,scissors,draw,0,0,sparkle_neutral,引き分けです

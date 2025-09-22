@@ -1,0 +1,7 @@
+animation_id,target_element,animation_type,duration,easing,delay,repeat,trigger_event
+level_up_glow,character_panel,glow_pulse,2000,ease_out,0,false,level_increase
+victory_sparkle,result_panel,particle_burst,1500,linear,500,false,win_result
+button_hover,ui_button,scale_bounce,300,ease_back,0,false,mouse_enter
+dialogue_typewriter,dialogue_text,typewriter,auto,linear,0,false,text_display
+transformation,cinderella_character,fade_transform,3000,ease_in_out,1000,false,costume_change
+star_twinkle,background_stars,opacity_cycle,2000,ease_in_out,random,infinite,page_load

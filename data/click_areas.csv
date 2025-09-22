@@ -1,0 +1,6 @@
+area_id,x_pos,y_pos,width,height,cursor_type,hover_effect,click_effect,sound_effect,action
+janken_rock,200,500,80,80,pointer,scale_up,bounce,click_btn.wav,select_rock
+janken_paper,350,500,80,80,pointer,scale_up,bounce,click_btn.wav,select_paper
+janken_scissors,500,500,80,80,pointer,scale_up,bounce,click_btn.wav,select_scissors
+cinderella_character,350,100,300,350,pointer,soft_glow,sparkle,magic_chime.wav,show_info
+next_dialogue,650,580,100,40,pointer,highlight,fade,page_turn.wav,advance_dialogue

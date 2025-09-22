@@ -1,0 +1,14 @@
+balance_id,category,difficulty,value_type,base_value,level_multiplier,max_value,min_value,description
+transformation_points,progression,all,integer,10,1.5,100,1,変身に必要なポイント
+ai_win_rate_easy,difficulty,easy,float,0.25,0.05,0.35,0.15,やさしい難易度のAI勝率
+ai_win_rate_normal,difficulty,normal,float,0.40,0.05,0.50,0.30,ふつう難易度のAI勝率
+ai_win_rate_hard,difficulty,hard,float,0.60,0.05,0.70,0.50,むずかしい難易度のAI勝率
+time_limit_easy,gameplay,easy,integer,240,0,300,180,やさしい制限時間（秒）
+time_limit_normal,gameplay,normal,integer,180,0,240,120,ふつう制限時間（秒）
+time_limit_hard,gameplay,hard,integer,120,0,180,90,むずかしい制限時間（秒）
+max_rounds,gameplay,all,integer,10,0,15,5,最大ラウンド数
+bonus_consecutive,scoring,all,integer,5,2,20,5,連勝ボーナス
+hint_display,ui,easy,boolean,true,0,true,false,ヒント表示の有無
+ai_strategy_level,ai,easy,integer,1,0,3,1,AI戦略レベル（1=ランダム多め、3=高戦略）
+ai_strategy_level,ai,normal,integer,2,0,3,1,AI戦略レベル（1=ランダム多め、3=高戦略）
+ai_strategy_level,ai,hard,integer,3,0,3,1,AI戦略レベル（1=ランダム多め、3=高戦略）

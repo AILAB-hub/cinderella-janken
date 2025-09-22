@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌟 シンデレラじゃんけん 🌟</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/placeholders.css">
+</head>
+<body>
+    <!-- Title Screen -->
+    <div id="titleScreen" class="screen active">
+        <div class="title-background">
+            <div class="stars-container">
+                <div class="star" style="top: 10%; left: 20%;"></div>
+                <div class="star" style="top: 30%; left: 80%;"></div>
+                <div class="star" style="top: 60%; left: 15%;"></div>
+                <div class="star" style="top: 80%; left: 70%;"></div>
+                <div class="star" style="top: 25%; left: 45%;"></div>
+            </div>
+            <div class="castle-silhouette"></div>
+        </div>
+        
+        <div class="title-content">
+            <h1 class="main-title">🌟 シンデレラじゃんけん 🌟</h1>
+            <div class="magic-wand">✨</div>
+            
+            <div class="menu-buttons">
+                <button class="menu-btn start-btn" data-action="showDifficulty">ゲーム開始</button>
+                <div class="difficulty-buttons hidden">
+                    <button class="menu-btn difficulty-btn easy" data-difficulty="easy">🌸 やさしい 🌸</button>
+                    <button class="menu-btn difficulty-btn normal" data-difficulty="normal">⭐ ふつう ⭐</button>
+                    <button class="menu-btn difficulty-btn hard" data-difficulty="hard">🔥 むずかしい 🔥</button>
+                </div>
+                <button class="menu-btn" data-action="showStory">ストーリー</button>
+                <button class="menu-btn" data-action="showSettings">設定</button>
+                <button class="menu-btn" data-action="showGallery">エンディングギャラリー</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Dialogue Screen -->
+    <div id="dialogueScreen" class="screen">
+        <div class="dialogue-background">
+            <div id="sceneBackground" class="scene-bg"></div>
+        </div>
+        
+        <div class="dialogue-content">
+            <div class="character-left">
+                <div id="cinderellaSprite" class="character-sprite"></div>
+            </div>
+            
+            <div class="character-right">
+                <div id="godmotherSprite" class="character-sprite"></div>
+            </div>
+            
+            <div class="dialogue-panel">
+                <div id="dialogueText" class="dialogue-text"></div>
+                <button id="nextButton" class="next-btn">NEXT</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Game Screen -->
+    <div id="gameScreen" class="screen">
+        <div class="game-background">
+            <div class="game-ui">
+                <!-- Status Panel -->
+                <div class="status-panel">
+                    <div class="round-info">
+                        <span class="round-counter">ラウンド: <span id="currentRound">1</span>/<span id="maxRounds">10</span></span>
+                    </div>
+                    <div class="level-info">
+                        <span class="level-text">変身レベル:</span>
+                        <div class="level-gauge">
+                            <div id="levelProgress" class="level-progress"></div>
+                        </div>
+                        <span id="levelText">1/5</span>
+                    </div>
+                    <div class="timer-info">
+                        <span class="timer">残り時間: <span id="timeRemaining">03:00</span></span>
+                    </div>
+                </div>
+
+                <!-- Character Display -->
+                <div class="character-display">
+                    <div id="cinderellaGameSprite" class="game-character">
+                        <div class="transformation-effect"></div>
+                    </div>
+                </div>
+
+                <!-- Game Controls -->
+                <div class="game-controls">
+                    <div class="janken-buttons">
+                        <button class="janken-btn" data-choice="rock">
+                            <div class="janken-icon">✊</div>
+                            <div class="janken-label">グー</div>
+                        </button>
+                        <button class="janken-btn" data-choice="paper">
+                            <div class="janken-icon">✋</div>
+                            <div class="janken-label">パー</div>
+                        </button>
+                        <button class="janken-btn" data-choice="scissors">
+                            <div class="janken-icon">✌️</div>
+                            <div class="janken-label">チョキ</div>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Result Display -->
+                <div id="resultPanel" class="result-panel hidden">
+                    <div class="result-content">
+                        <h3 id="resultTitle">結果</h3>
+                        <div class="choices-display">
+                            <div class="player-choice">
+                                <span>あなた</span>
+                                <div id="playerChoiceIcon" class="choice-icon"></div>
+                            </div>
+                            <div class="vs-text">VS</div>
+                            <div class="ai-choice">
+                                <span>シンデレラ</span>
+                                <div id="aiChoiceIcon" class="choice-icon"></div>
+                            </div>
+                        </div>
+                        <div id="resultMessage" class="result-message"></div>
+                        <button id="nextRoundBtn" class="next-round-btn">次のラウンド</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Ending Screens -->
+    <div id="endingScreen" class="screen">
+        <div class="ending-background">
+            <div id="endingBg" class="ending-bg"></div>
+        </div>
+        
+        <div class="ending-content">
+            <h2 id="endingTitle" class="ending-title"></h2>
+            <div class="ending-character">
+                <div id="endingCharacter" class="ending-sprite"></div>
+            </div>
+            <div class="ending-text">
+                <p id="endingMessage"></p>
+            </div>
+            <div class="ending-buttons">
+                <button class="ending-btn" data-action="backToTitle">タイトルに戻る</button>
+                <button class="ending-btn" data-action="playAgain">もう一度遊ぶ</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Audio Elements -->
+    <audio id="bgmPlayer" loop></audio>
+    <audio id="sfxPlayer"></audio>
+
+    <!-- Scripts -->
+    <script src="src/csvManager.js"></script>
+    <script src="src/gameLogic.js"></script>
+    <script src="src/uiManager.js"></script>
+    <script src="src/audioManager.js"></script>
+    <script src="src/main.js"></script>
+</body>
+</html>

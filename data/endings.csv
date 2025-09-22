@@ -1,0 +1,5 @@
+ending_id,ending_name,min_level,min_win_rate,max_level,max_win_rate,priority,title_text,description
+princess,プリンセスエンディング,5,0.7,5,1.0,1,真のプリンセス,完璧な魔法で最高の変身を遂げました
+lady,レディエンディング,4,0.5,5,0.69,2,エレガントなレディ,上品で美しい女性になりました
+maid,メイドエンディング,2,0.0,3,1.0,3,素敵なメイド,清楚で可愛らしい姿に変身
+commoner,庶民エンディング,1,0.0,1,1.0,4,心の美しさ,外見は変わらずとも心は美しいまま

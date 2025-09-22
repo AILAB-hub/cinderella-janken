@@ -1,0 +1,11 @@
+element_id,element_type,image_normal,image_hover,image_pressed,x_pos,y_pos,width,height,z_index
+btn_start,button,btn_start_normal.png,btn_start_hover.png,btn_start_pressed.png,400,250,200,60,10
+btn_difficulty_easy,difficulty_button,btn_easy_normal.png,btn_easy_hover.png,btn_easy_pressed.png,400,320,200,50,10
+btn_difficulty_normal,difficulty_button,btn_normal_normal.png,btn_normal_hover.png,btn_normal_pressed.png,400,380,200,50,10
+btn_difficulty_hard,difficulty_button,btn_hard_normal.png,btn_hard_hover.png,btn_hard_pressed.png,400,440,200,50,10
+btn_story,button,btn_story_normal.png,btn_story_hover.png,btn_story_pressed.png,400,500,200,60,10
+btn_settings,button,btn_settings_normal.png,btn_settings_hover.png,btn_settings_pressed.png,400,560,200,60,10
+btn_gallery,button,btn_gallery_normal.png,btn_gallery_hover.png,btn_gallery_pressed.png,400,620,200,60,10
+btn_rock,janken_button,janken_rock_normal.png,janken_rock_hover.png,janken_rock_pressed.png,200,500,80,80,15
+btn_paper,janken_button,janken_paper_normal.png,janken_paper_hover.png,janken_paper_pressed.png,350,500,80,80,15
+btn_scissors,janken_button,janken_scissors_normal.png,janken_scissors_hover.png,janken_scissors_pressed.png,500,500,80,80,15
